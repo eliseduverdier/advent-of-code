@@ -1,3 +1,4 @@
 /_*
 .env
 !.env.dist
+input.txt
